@@ -10,6 +10,10 @@ const nextConfig: NextConfig = {
             key: "Content-Type",
             value: "application/json",
           },
+          {
+            key: "Content-Disposition",
+            value: "inline",
+          },
         ],
       },
       {
