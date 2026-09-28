@@ -1,0 +1,16 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "6H64B7V4RQ.com.temirlan.engramgo"
+        ],
+        "components": [
+          {
+            "/": "/family"
+          }
+        ]
+      }
+    ]
+  }
+}

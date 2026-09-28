@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "kg.temirlan.timaenglish",
+      "sha256_cert_fingerprints": [
+        "9A:31:92:2D:98:E3:CA:FF:6F:21:2D:60:4C:C5:95:38:DE:53:EB:BE:69:85:C1:EC:E2:38:CD:A0:67:E1:95:8C"
+      ]
+    }
+  }
+]
