@@ -85,7 +85,7 @@ export default function TermsOfUse() {
             Questions about these Terms:
           </p>
           <div className="mt-1 font-semibold text-black dark:text-white">
-            timaenglish.app@gmail.com
+            support@timaenglish.app
           </div>
         </div>
       </section>

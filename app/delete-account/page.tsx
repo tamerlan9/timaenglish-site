@@ -18,7 +18,7 @@ const pCls = "text-zinc-700 dark:text-zinc-300 leading-relaxed";
 
 export default function DeleteAccountPage() {
   return (
-    <LegalPage title="Account and Data Deletion" updatedAt="2026-03-09">
+    <LegalPage title="Account and Data Deletion" updatedAt="2026-12-18">
       {/* Intro */}
       <p className={pCls}>
         Users of <strong>Tima English</strong> can delete their account and all
@@ -41,18 +41,18 @@ export default function DeleteAccountPage() {
       </section>
 
       {/* Fallback */}
-      <section className={sectionCls}>
-        <h2 className={h2Cls}>If you cannot access the app</h2>
-        <p className={pCls}>
-          If you are unable to access the app, contact our support team and provide the
-          <strong> Account</strong> shown in the app settings under
-        <strong> Technical information</strong>.
-        </p>
+	<section className={sectionCls}>
+ 	 <h2 className={h2Cls}>If you cannot access the app</h2>
+  	<p className={pCls}>
+   	 If you are unable to access the app, contact our support team
+   	 using the email address you used to register your Tima English
+   	 account and request account deletion.
+ 	 </p>
 
-        <div className="mt-3 font-semibold text-black dark:text-white">
-          timaenglish.app@gmail.com
-        </div>
-      </section>
+  	<div className="mt-3 font-semibold text-black dark:text-white">
+  	  support@timaenglish.app
+ 	 </div>
+	</section>
 
       {/* Data deleted */}
       <section className={sectionCls}>

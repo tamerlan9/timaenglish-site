@@ -95,7 +95,7 @@ export default function PrivacyPolicy() {
             You can request account and data deletion at any time by contacting:
           </p>
           <div className="mt-1 font-semibold text-black dark:text-white">
-            timaenglish.app@gmail.com
+            support@timaenglish.app
           </div>
         </div>
       </section>

@@ -129,10 +129,10 @@ export default function Home() {
         <div className="mt-3">
           Contact me:{" "}
           <a
-            href="mailto:timaenglish.app@gmail.com"
+            href="mailto:support@timaenglish.app"
             className="hover:underline"
           >
-            timaenglish.app@gmail.com
+            support@timaenglish.app
           </a>
         </div>
 
